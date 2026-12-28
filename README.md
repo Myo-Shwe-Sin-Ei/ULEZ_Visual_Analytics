@@ -44,7 +44,7 @@ Full paper: [ULEZ_Air_Policy.pdf](ULEZ_Air_Policy.pdf)
 
 ### 3. NO2 fell more than particulates
 
-<img src="figures/figure09_yearly_overall.png" alt="figure09_yearly_overall" width="600" />
+<img src="figures/figure09_yearly_overall.png" alt="figure09_yearly_overall" width="500" />
 
 *Yearly average concentrations (µg/m³).*
 
