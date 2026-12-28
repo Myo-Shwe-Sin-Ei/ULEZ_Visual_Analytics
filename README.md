@@ -20,11 +20,11 @@ Full paper: [ULEZ_Air_Policy.pdf](ULEZ_Air_Policy.pdf)
 
 ### 1. NO2 fell before COVID-19, and stayed down afterwards
 
-![Monthly NO2, PM10 and PM2.5 with ULEZ phases and lockdowns marked](figures/figure03_temporal_overview.png)
+<img src="figures/figure03_temporal_overview.png" alt="figure03_temporal_overview" width="700" />
 
 *Monthly average concentrations, with ULEZ phases (dashed lines) and lockdowns (shaded).*
 
-![NO2 level in each period](figures/figure05_waterfall_no2.png)
+<img src="figures/figure05_waterfall_no2.png" alt="figure05_waterfall_no2" width="700" />
 
 *Average NO2 by period.*
 
@@ -34,7 +34,7 @@ Full paper: [ULEZ_Air_Policy.pdf](ULEZ_Air_Policy.pdf)
 
 ### 2. Traffic sites improved the most
 
-![NO2 by site type and period](figures/figure06_no2_by_site_type.png)
+<img src="figures/figure06_no2_by_site_type.png" alt="figure06_no2_by_site_type" width="500" />
 
 *Average NO2 by site type and period.*
 
@@ -44,7 +44,7 @@ Full paper: [ULEZ_Air_Policy.pdf](ULEZ_Air_Policy.pdf)
 
 ### 3. NO2 fell more than particulates
 
-![Yearly average concentration of each pollutant](figures/figure09_yearly_overall.png)
+<img src="figures/figure09_yearly_overall.png" alt="figure09_yearly_overall" width="600" />
 
 *Yearly average concentrations (µg/m³).*
 
