@@ -62,17 +62,5 @@ PM2.5 showed almost no weekday effect, which suggests sources ULEZ does not reac
 - There are only 13 stations, mostly in inner and central London, and some lack data for every year.
 - The sources of PM2.5 and PM10 are inferred, not measured.
 
-## Repository
 
-| Path | Contents |
-|---|---|
-| `ULEZ_Air_Policy.pdf` | The paper |
-| `figures/` | All 10 figures from the paper |
-| `Figure Jupyter notebooks/00_Main_ULEZ_Air_Policy_Figures.ipynb` | Recreates Figures 2-10 |
-| `Figure Jupyter notebooks/01` to `04` | Exploratory analysis and extra charts |
-
-The notebooks use Python with pandas, NumPy, Matplotlib, seaborn and SciPy. They read `london_master_dataset.csv`, which is not included in this repository.
-
-## Author
-
-Myo Shwe Sin Ei, MSc Data Science, City St George's, University of London. Coursework for INM433 Visual Analytics.
+The notebooks use Python with pandas, NumPy, Matplotlib, seaborn and SciPy.
