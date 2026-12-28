@@ -12,15 +12,21 @@ Full paper: [ULEZ_Air_Policy.pdf](ULEZ_Air_Policy.pdf)
 2. Does the effect vary by location type, as a traffic policy should?
 3. Did NO2, PM2.5 and PM10 respond differently?
 
+<img src="figures/figure01_analytical_workflow.png" alt="figure01_analytical_workflow" width="300" />
+
 ## Data
 
 65,532 daily readings from 13 London monitoring stations, 2017-2024, from [DEFRA UK-AIR](https://uk-air.defra.gov.uk/data/data_selector).
+
+<img src="figures/figure04_daily_heatmaps.png" alt="figure04_daily_heatmaps" width="800" />
+
+<img src="figures/figure02_pollutant_distributions.png" alt="figure02_pollutant_distributions" width="650" />
 
 ## Findings
 
 ### 1. NO2 fell before COVID-19, and stayed down afterwards
 
-<img src="figures/figure03_temporal_overview.png" alt="figure03_temporal_overview" width="700" />
+<img src="figures/figure03_temporal_overview.png" alt="figure03_temporal_overview" width="650" />
 
 *Monthly average concentrations, with ULEZ phases (dashed lines) and lockdowns (shaded).*
 
@@ -41,6 +47,8 @@ Full paper: [ULEZ_Air_Policy.pdf](ULEZ_Air_Policy.pdf)
 - NO2 at urban traffic sites fell 41% (45.5 to 26.8 µg/m³), compared with about 25% at suburban background sites.
 - The gap between these two site types narrowed from 24 to 11 µg/m³.
 - NO2 was higher on weekdays than weekends at every station, which points to traffic as the source.
+
+<img src="figures/figure07_weekday_weekend_by_station.png" alt="figure07_weekday_weekend_by_station" width="700" />
 
 ### 3. NO2 fell more than particulates
 
